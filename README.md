@@ -8,11 +8,7 @@
 
 ## 👩‍💻 Israa Jamal
 
-**AI Linguist • Legal Translator • AI Evaluation & Data Specialist**
-
-## 👩‍💻 Israa Jamal
-
-**AI Linguist • Legal Translator • Prompt Engineer**
+**AI Linguist • Legal Translator • Prompt Engineer• AI Evaluation & Data Specialist**
 
 AI Linguist specializing in Prompt Engineering, AI Evaluation, Data Annotation, and Arabic language technologies, with professional experience in legal translation and linguistic quality assurance. 
 Passionate about designing reliable AI workflows that combine linguistic accuracy, structured data processing, and responsible AI evaluation.
