@@ -1,0 +1,11 @@
+ai_studio_share_link.txt
+Google AI Studio Prompt Share Link
+
+Task:
+ISO Technical Translation Prompt Lab
+
+Shared Prompt:
+https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221r8Y7hGspX__CGKNXoxNWOa3gmSbrvA2j%22%5D,%22action%22:%22open%22,%22userId%22:%22108204978221077865513%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
+
+Note:
+This shared prompt contains the complete AI Studio session used to perform the ISO-based technical translation task.
